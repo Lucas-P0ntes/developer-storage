@@ -4,6 +4,28 @@ Educational macOS storage explorer for **Apple** and **Android** developers. It 
 
 This is **not** a generic “CleanMyMac” clone. Transparency comes first.
 
+## Screenshots
+
+### Light
+
+<p align="center">
+  <img src="docs/screenshots/dashboard-light.jpg" alt="Dashboard — light mode" width="720" />
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/consumers-light.jpg" alt="Top consumers and safety legend — light mode" width="720" />
+</p>
+
+### Dark
+
+<p align="center">
+  <img src="docs/screenshots/dashboard-dark.jpg" alt="Dashboard — dark mode" width="720" />
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/detail-dark.jpg" alt="Item detail (CoreSimulator) — dark mode" width="720" />
+</p>
+
 ## Requirements
 
 - macOS 14.0+
